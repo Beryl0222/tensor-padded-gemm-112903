@@ -19,7 +19,6 @@
   "hidden": [
     {
       "id": "g0",
-      "kind": "present",
       "cols": [
         0,
         2
@@ -31,7 +30,6 @@
     },
     {
       "id": "g1",
-      "kind": "missing",
       "cols": [
         1,
         3
@@ -87,8 +85,8 @@
         0,
         2
       ],
-      "atol": 0.012,
-      "scale": 0.015625,
+      "atol": 0.022,
+      "scale": 0.03125,
       "encoding": "i8"
     },
     {
